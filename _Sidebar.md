@@ -1,2 +1,2 @@
-Side
-Bare
+A Side
+B Bare
